@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Authentication</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="auth-box">
+
+        <h2>Create Account</h2>
+
+        <form id="registerForm">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+            >
+
+            <small id="emailError"></small>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+            >
+
+            <small id="passwordError"></small>
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+            >
+
+            <small id="confirmError"></small>
+
+            <button type="submit">
+                Register
+            </button>
+
+        </form>
+
+        <div class="divider">
+            OR
+        </div>
+
+        <div class="social-buttons">
+
+            <button class="google">
+                Google
+            </button>
+
+            <button class="github">
+                GitHub
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
